@@ -9,7 +9,7 @@ import { ESdsfModel, ISdsfInstanceConfig } from '../common/SdsfTypes'
 const SdsfIcon = <Terminal />
 
 // SDSF's documentation is its README on GitHub; this is the section about the terminal.
-const HELP_URL = 'https://github.com/jfvilas/kwirth/tree/master/plugins/sdsf#the-terminal'
+const HELP_URL = 'https://github.com/jfvilas/sdsf#the-terminal'
 
 const MODELS: { model: ESdsfModel; label: string }[] = [
     { model: ESdsfModel.MODEL2, label: '3278-2 (24x80)' },

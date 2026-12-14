@@ -7,11 +7,11 @@ pod to browse its log and `C` to cancel it, page with PF7/PF8 and come back with
 ![The DA panel](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/da.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/sdsf`)
+- Plugin source: https://github.com/jfvilas/sdsf
 - License: MIT.
 - The 3270 terminal itself (engine, screen, keyboard and the [rbanffy/3270font](https://github.com/rbanffy/3270font)
   font) comes from the **Block Terminal** DCE, `@jfvilas/kwirth-dce-blockterm`
-  ([`dces/blockterm`](https://github.com/jfvilas/kwirth/tree/master/dces/blockterm)), which SDSF requires.
+  ([github.com/jfvilas/blockterm](https://github.com/jfvilas/blockterm)), which SDSF requires.
 
 ## What it is
 
