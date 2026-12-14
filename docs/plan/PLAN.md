@@ -1,17 +1,17 @@
 # SDSF — plan y backlog
 
-> **ESTADO — EN CURSO** (2026-11-28). Publicado: `plugin/sdsf@0.12.0` (npm `@jfvilas` y marketplace de
-> github.com/jfvilas/kwirth). Hechos el MVP (S0–S5), el S6 (`LOG`), el S7 (`ST`/`O`/`H`), el S7b
+> ✅ **ESTADO — CERRADO** (2026-12-14). Publicado: `plugin/sdsf@0.12.0` (npm `@jfvilas` y marketplace de
+> jfvilas). Hechos el MVP (S0–S5), el S6 (`LOG`), el S7 (`ST`/`O`/`H`), el S7b
 > (parámetros del `DA`), el S9 (modelo de terminal y color en el setup) y el S8 (`INIT`). Fase 2 completa.
 > Hecho el S10 (el Confirm Action de SDSF). **Fase 3a completa:** S11 (`I`, `ULOG`), S12 (`JC`, `SR`) y S13
-> (`RES`, `SP`). Hecho el S14 (JOBNAME = workload, D17). Quedan la fase 3 (`X`) y la V2 (SYSNAME, tn3270), en §4. Cuelga del [PRD](PRD.md) y no repite ni su problema ni sus decisiones de producto
+> (`RES`, `SP`). Hecho el S14 (JOBNAME = workload, D17). Lo que queda —la fase 3 (`X`, `PS`) y la V2 (SYSNAME,
+> tn3270…)— es backlog, en §4. Cuelga del [PRD](PRD.md) y no repite ni su problema ni sus decisiones de producto
 > (D1–D11).
 >
-> **Dónde vive:** `~/github/kwirth/plugins/sdsf`. Es un repo anidado (rama `main`, identidad `jfvilas`)
-> **sin remoto** y gitignorado en el core, igual que depthcharge. Se sube a master de github.com/jfvilas/kwirth
-> con `git subtree`, desde `~/github/jfvilas/kwirth`:
-> `git pull --ff-only origin master && git subtree pull --prefix plugins/sdsf ~/github/kwirth/plugins/sdsf main && git push origin master`.
-> ⛔ No ponerle `origin` = jfvilas/kwirth al repo anidado.
+> **Dónde vive:** `~/github/kwirth/plugins/sdsf`, repo anidado (rama `master`, identidad `jfvilas`) gitignorado en
+> el core, con `origin` = **github.com/jfvilas/sdsf**, su repo propio: se sube con `git push`. (Hasta el 2026-12-14
+> no tenía remoto y se copiaba a `plugins/sdsf` de github.com/jfvilas/kwirth con `git subtree`; ese modelo se
+> retiró: jfvilas/kwirth es ahora solo el índice y el marketplace.)
 >
 > Documento **vivo y append-only**: las fases cerradas no se borran, se marcan. Se para al final de
 > **cada stream**: commit, informe y OK antes del siguiente.
