@@ -4,7 +4,7 @@ z/OS SDSF on an IBM 3270 terminal (24x80, 32x80 or 27x132, in colour or green ph
 except that what it lists are **pods** instead of address spaces. Type `DA`, put `S` in front of a
 pod to browse its log and `C` to cancel it, page with PF7/PF8 and come back with PF3.
 
-![The DA panel](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/da.png)
+![The DA panel](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/da.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/sdsf`)
@@ -201,67 +201,67 @@ key reaches; a volume is shown when its claim is in one of them, and a volume no
 
 The primary option menu:
 
-![Primary option menu](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/menu.png)
+![Primary option menu](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/menu.png)
 
 A container log, with `S`:
 
-![Output display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/browse.png)
+![Output display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/browse.png)
 
 The pod's containers, with `?`:
 
-![Job data set display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/containers.png)
+![Job data set display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/containers.png)
 
 The cluster's events as the SYSLOG, with `LOG` (warnings in yellow, failures in red):
 
-![SYSLOG](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/syslog.png)
+![SYSLOG](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/syslog.png)
 
 Jobs and CronJobs, with `ST`:
 
-![Status display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/st.png)
+![Status display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/st.png)
 
 The nodes as initiators, with `INIT`:
 
-![Initiator display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/init.png)
+![Initiator display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/init.png)
 
 The priority classes as job classes, with `JC`:
 
-![Job class display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/jc.png)
+![Job class display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/jc.png)
 
 The CSRs waiting for a reply, with `SR`:
 
-![System requests](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/sr.png)
+![System requests](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/sr.png)
 
 The quotas as resources, with `RES`:
 
-![Resource display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/res.png)
+![Resource display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/res.png)
 
 The volumes and the claims waiting for one, with `SP`:
 
-![Spool volume display](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/sp.png)
+![Spool volume display](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/sp.png)
 
 A Deployment in ISPF EDIT, with `SE`:
 
-![ISPF EDIT](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/edit.png)
+![ISPF EDIT](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/edit.png)
 
 What the operator did in the session, with `ULOG`:
 
-![ULOG](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/ulog.png)
+![ULOG](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/ulog.png)
 
 Cancelling a pod, with `C`:
 
-![Confirm action](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/confirm.png)
+![Confirm action](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/confirm.png)
 
 A 3278-2 in green phosphor:
 
-![3278-2 green](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/model2-green.png)
+![3278-2 green](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/model2-green.png)
 
 A 3278-5, 27x132, where the DA shows its CPU% and Status columns without PF11:
 
-![3278-5](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/model5.png)
+![3278-5](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/model5.png)
 
 Full screen, with the OIA under the last row:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/sdsf/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/sdsf/master/docs/screenshots/fullscreen.png)
 
 ## Building
 
